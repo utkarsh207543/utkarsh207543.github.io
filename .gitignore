@@ -1,0 +1,9 @@
+# Keep local private configuration, encrypted vault, raw certs, and caches out of Git!
+private_config.local.json
+*.local.json
+vault/
+raw_certs/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

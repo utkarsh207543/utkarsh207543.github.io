@@ -1,0 +1,182 @@
+{
+  "name": "Utkarsh Kumar Singh",
+  "headline": "Ph.D. Candidate (Thesis Submitted) in Applied Physics | Quantum Photonics | Optical Instrumentation | Embedded Systems",
+  "location": "New Delhi & Pune, India",
+  "public_links": {
+    "email_primary": "utkarsh207543@gmail.com",
+    "email_ieee": "utkarsh@ieee.org",
+    "linkedin": "https://www.linkedin.com/in/utkarsh207543/",
+    "github": "https://github.com/utkarsh207543"
+  },
+  "memberships": [
+    "IEEE (93645166)",
+    "Optica (1991975)",
+    "APS (62232938)",
+    "SPIE (Student)",
+    "ILA (LM1480)"
+  ],
+  "summary": "Experimental physicist and electronics engineer (Ph.D. thesis submitted, DRDO–DIAT Pune) specializing in hardware QRNGs, single-photon detection, optical design, and embedded instrumentation. Built SPDC and diode-laser QRNGs, QMUS (prototype USB randomness source), a NIST SP 800-22 web suite, and an open-source SHA-256 beacon, with 3 first-author journal papers (Optik ×2, Journal of Optics). Bringing hands-on optics R&D, IIT Delhi Li-Fi/TSDSI/IEEE standards work, and fast lab-to-prototype execution.",
+  "education": [
+    {
+      "degree": "Ph.D. in Applied Physics (Thesis Submitted: 01 Sept 2026)",
+      "institution": "Defence Institute of Advanced Technology (DIAT), DRDO, Pune",
+      "duration": "Aug 2023 – Present",
+      "score": "Coursework SGPA: 8.00 / 10",
+      "details": "Thesis: Development and Evaluation of Optical Entropy Sources for Quantum Random Number Generation and Cryptographic Applications (Supervisor: Prof. Devnath Dhirhe).",
+      "certs": []
+    },
+    {
+      "degree": "M.Tech. in Opto-Electronics and Communication Systems",
+      "institution": "Defence Institute of Advanced Technology (DIAT), DRDO, Pune",
+      "duration": "Oct 2021 – May 2023",
+      "score": "CGPA: 8.32 / 10",
+      "details": "",
+      "certs": []
+    },
+    {
+      "degree": "B.Tech. in Electronics and Communication Engineering",
+      "institution": "Maharaja Surajmal Institute of Technology (MSIT), GGSIPU, New Delhi",
+      "duration": "Aug 2015 – May 2019",
+      "score": "CGPA: 8.08 / 10",
+      "details": "Exemplary Student Award (2019).",
+      "certs": []
+    }
+  ],
+  "experience": [
+    {
+      "role": "Ph.D. Research Scholar & Teaching Assistant",
+      "org": "Defence Institute of Advanced Technology (DIAT), DRDO — Dept. of Applied Physics, Pune",
+      "duration": "Aug 2023 – Present",
+      "bullets": [
+        "Engineered SPDC heralded single-photon QRNGs (405 nm pump, Type-I BBO, Swabian Time Tagger Ultra), quantum-well diode-laser QRNGs, and QMUS (prototype miniaturized USB quantum randomness source).",
+        "Formulated physics-based certified min-entropy bounds and deployed a NIST SP 800-22 web validation suite alongside a SHA-256 forward-hash-chained public randomness beacon.",
+        "Executed INUP-i2i nanofabrication projects at IIT Guwahati (Aug–Nov 2023) covering OLEDs, microfluidic channels, SAW devices, dynamical polarization mode converters, and WS2 quantum-dot FET photodetectors.",
+        "Served as Lab In-Charge for Electronics & High-Power CO2 Laser Facility and Teaching Assistant for Laser & Electro-Optics Lab, Electronics Lab, Electronics Engineering, and Computational Photonics."
+      ],
+      "certs": []
+    },
+    {
+      "role": "Research Mentor (Part-Time)",
+      "org": "CreatED — Research & Build Program (Remote)",
+      "duration": "Dec 2026 – Present",
+      "bullets": [
+        "Mentor STEM students 1:1 from ideation and literature review through prototype/experimental design, data analysis, manuscript writing, and journal submission."
+      ],
+      "certs": []
+    },
+    {
+      "role": "Project Scientist",
+      "org": "Indian Institute of Technology Delhi (IIT Delhi) — Dept. of Electrical Engineering, New Delhi",
+      "duration": "Jan 2021 – Sept 2021",
+      "bullets": [
+        "Conducted R&D on Li-Fi / Visible Light Communication (VLC) systems under Prof. Abhishek Dixit (Project RP03521).",
+        "Designed wide-angle constant-focus aspheric lenslet systems and opto-mechanical focus stabilizers for PIN photodetectors.",
+        "Contributed technical inputs to 5G Li-Fi standardization with TSDSI and IEEE Standards Association (IEEE SA)."
+      ],
+      "certs": []
+    },
+    {
+      "role": "IT Consultant",
+      "org": "The Chintels School — Kanpur, India (Remote)",
+      "duration": "Aug 2019 – Dec 2020",
+      "bullets": [
+        "Architected school-wide transition to online education during COVID-19, upgrading IT infrastructure, remote cybersecurity, vendor procurement, and digital-tool training for faculty and students."
+      ],
+      "certs": []
+    },
+    {
+      "role": "Research Trainee (Material Science) & Embedded Robotics Intern",
+      "org": "CSIR–National Physical Laboratory (2017, 2018) | Jmoons Technologies (2015), New Delhi",
+      "duration": "2015 – 2018",
+      "bullets": [
+        "Synthesized graphene and graphene-infused foam bio-electrodes for brain-wave interfacing (2017) and fabricated graphene-based pressure sensors (2018) under Dr. Parveen Saini at CSIR–NPL.",
+        "Developed Arduino and ESP32 embedded robotics and home-automation prototypes at Jmoons Technologies (2015)."
+      ],
+      "certs": []
+    }
+  ],
+  "publications": [
+    {
+      "type": "Journal (First Author)",
+      "citation": "U. K. Singh, B. Sharma, D. Dhirhe, \"Quantum-randomness-assisted image encryption using hardware QRNG-driven block permutation and Fisher–Yates shuffling,\" Optik (Elsevier), 172874, 2026.",
+      "certs": []
+    },
+    {
+      "type": "Journal (First Author)",
+      "citation": "U. K. Singh, S. Saini, P. Bhujbal, D. Dhirhe, \"Numerical investigation of spectral-filtering-induced picosecond rogue-wave dynamics in a figure-8 fiber laser as a potential entropy source for random number generation,\" Journal of Optics (Springer), pp. 1–16, 2026.",
+      "certs": []
+    },
+    {
+      "type": "Journal (First & Corresponding Author)",
+      "citation": "U. K. Singh, S. Saini, P. Bhujbal, D. Dhirhe, \"Quantum random number generator exploiting polarization-resolved emission in quantum well lasers,\" Optik (Elsevier), Vol. 350, 172756, 2026.",
+      "certs": []
+    },
+    {
+      "type": "Conference (Optica Quantum 2.0, Glasgow, UK)",
+      "citation": "U. K. Singh, A. Saifi, D. Dhirhe, \"Entropy-Time Duality and Certified Min-Entropy in an SPDC-Based Quantum Random Number Generator,\" Optica Quantum 2.0 Conference, QTu3A.11, June 2026.",
+      "certs": []
+    },
+    {
+      "type": "Conference (JSAP–Optica Joint Symposia)",
+      "citation": "U. K. Singh, D. Dhirhe, \"Cross-Physical Consistency of Quantum Randomness from Distinct Quantum Processes,\" JSAP–Optica Joint Symposia, 10p_E219_10, 2026.",
+      "certs": []
+    },
+    {
+      "type": "Conference (FiO LS 2025, Denver, USA)",
+      "citation": "U. K. Singh, S. Saini, D. Dhirhe, \"Quantum-Sourced Verifiable Randomness Beacon Using an SPDC Heralded Single-Photon QRNG with a 50:50 Beam Splitter,\" FiO LS, TGS2025, p. 53, Oct 2025.",
+      "certs": []
+    },
+    {
+      "type": "Additional Publications",
+      "citation": "3 SCI/Scopus co-authored journal papers (Adv. Compos. Hybrid Mater. Springer Nature 2025; J. Mater. Sci. Mater. Electron. Springer 2025; ES Energy Environ. 2025) and 7 conference papers (FiO LS 2026 Rochester incl. JTu5A.13, EOP-2025 IRDE-DRDO, i-COLD-2023, NLS-31 IIT Kharagpur).",
+      "certs": []
+    }
+  ],
+  "grants_and_awards": [
+    {
+      "title": "Competitive Qualifications",
+      "subtitle": "UGC-NET Qualified (Electronic Science, June 2025) | GATE (ECE) Qualified (2020, 2021)",
+      "certs": []
+    },
+    {
+      "title": "Travel Grants",
+      "subtitle": "CSIR Foreign Travel Grant (UK Quantum 2.0, 2026); Optica Student Leadership Conference (Rochester, 2026); Optica Career Accelerator (Washington DC, 2025); DIAT Travel Grants (FiO LS 2025, EOP-2025); IEEE R10 SYWL (Indonesia, 2018).",
+      "certs": []
+    },
+    {
+      "title": "Research Grants & Fellowships",
+      "subtitle": "DRDO–DIAT Ph.D. Institute Fellowship (2023–2026); INUP-i2i Nanofabrication Grant at IIT Guwahati (2023); AICTE GATE PG Scholarship (2021–2023).",
+      "certs": []
+    }
+  ],
+  "leadership_and_training": [
+    {
+      "title": "Leadership",
+      "subtitle": "Vice President, Optica DIAT Student Chapter (prev. Tech. Activities Coord.); Founder, AWP–PCB Lab (MSIT); TEDs Lead, IEEE P1451.7 SA; Industrial Relations Rep., IEEE India Council SCT (2019); Tech. Activities Coord., IEEE Delhi Section (2018–19).",
+      "certs": []
+    },
+    {
+      "title": "Talks & Mentoring",
+      "subtitle": "Speaker at Laser World of Photonics India (Mumbai, 2024) & TEDxSGGSCC (2019); Mentor/Judge at HackNSUT & Hack With Her.",
+      "certs": []
+    }
+  ],
+  "skills": [
+    {
+      "category": "Optics & Quantum",
+      "items": "SPDC Photon-Pair Sources, Quantum-Well / Diode / Ultrafast Fiber / CO2 / Nd:YAG / He-Ne Lasers, SPADs, Time-Tagging (Swabian Time Tagger Ultra), Min-Entropy Certification, NIST SP 800-22, Li-Fi/VLC, Aspheric Lens Design."
+    },
+    {
+      "category": "Characterization",
+      "items": "FTIR, OTDR, Z-Scan, Ellipsometry, ICCD Imaging, Cleanroom Nanofabrication (OLED, SAW, Microfluidics, FET)."
+    },
+    {
+      "category": "Software & Code",
+      "items": "Python, C/C++, NVIDIA CUDA, MATLAB, COMSOL, Zemax/Optical Simulation, KiCad/PCB Design, ADS, Arduino, ESP32, Git, Linux, LaTeX."
+    },
+    {
+      "category": "Languages",
+      "items": "English (Full Professional Proficiency / Native-equivalent), Hindi (Native), Japanese (Beginner)."
+    }
+  ]
+}
